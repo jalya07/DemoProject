@@ -1,0 +1,15 @@
+/Users/jalyahesenli/Projects/DemoMiniProject/DemoMiniProject1/bin/Debug/net7.0/DemoMiniProject1
+/Users/jalyahesenli/Projects/DemoMiniProject/DemoMiniProject1/bin/Debug/net7.0/DemoMiniProject1.deps.json
+/Users/jalyahesenli/Projects/DemoMiniProject/DemoMiniProject1/bin/Debug/net7.0/DemoMiniProject1.runtimeconfig.json
+/Users/jalyahesenli/Projects/DemoMiniProject/DemoMiniProject1/bin/Debug/net7.0/DemoMiniProject1.dll
+/Users/jalyahesenli/Projects/DemoMiniProject/DemoMiniProject1/bin/Debug/net7.0/DemoMiniProject1.pdb
+/Users/jalyahesenli/Projects/DemoMiniProject/DemoMiniProject1/obj/Debug/net7.0/DemoMiniProject1.csproj.AssemblyReference.cache
+/Users/jalyahesenli/Projects/DemoMiniProject/DemoMiniProject1/obj/Debug/net7.0/DemoMiniProject1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jalyahesenli/Projects/DemoMiniProject/DemoMiniProject1/obj/Debug/net7.0/DemoMiniProject1.AssemblyInfoInputs.cache
+/Users/jalyahesenli/Projects/DemoMiniProject/DemoMiniProject1/obj/Debug/net7.0/DemoMiniProject1.AssemblyInfo.cs
+/Users/jalyahesenli/Projects/DemoMiniProject/DemoMiniProject1/obj/Debug/net7.0/DemoMiniProject1.csproj.CoreCompileInputs.cache
+/Users/jalyahesenli/Projects/DemoMiniProject/DemoMiniProject1/obj/Debug/net7.0/DemoMiniProject1.dll
+/Users/jalyahesenli/Projects/DemoMiniProject/DemoMiniProject1/obj/Debug/net7.0/refint/DemoMiniProject1.dll
+/Users/jalyahesenli/Projects/DemoMiniProject/DemoMiniProject1/obj/Debug/net7.0/DemoMiniProject1.pdb
+/Users/jalyahesenli/Projects/DemoMiniProject/DemoMiniProject1/obj/Debug/net7.0/DemoMiniProject1.genruntimeconfig.cache
+/Users/jalyahesenli/Projects/DemoMiniProject/DemoMiniProject1/obj/Debug/net7.0/ref/DemoMiniProject1.dll
